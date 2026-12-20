@@ -7,7 +7,7 @@ import SellingPoint from "../elements/SellingPoint";
 
 export const Services = () => {
   return (
-    <section id="services">
+    <section id="services" className="services-section relative py-8">
       {" "}
       <Container className="space-y-10 md:space-y-12 -mt-4">
         <div className="text-center max-w-3xl mx-auto space-y-4">

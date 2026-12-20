@@ -18,7 +18,10 @@ export const Navbar = () => {
   const [dropdownOpen, setDropdownOpen] = useState(false);
 
   return (
-    <header className="z-50 py-6 bg-white" style={{ color: darkBlue }}>
+    <header
+      className="z-50 py-6 bg-transparent border-b border-[#e5dcd0]/70"
+      style={{ color: darkBlue }}
+    >
       <Container>
         <nav className="w-full flex flex-col lg:flex-row lg:items-start lg:justify-between">
           {/* --- Top Row: Logo + Dropdown / Nav Links --- */}

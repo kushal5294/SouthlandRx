@@ -5,11 +5,11 @@ import { email, address } from "../../utils/constants";
 
 export const ContactInfo = () => {
   return (
-    <section id="contact-info" className="py-4 md:py-12 -mt-8 mb-8 lg:mb-0">
+    <section id="contact-info" className="contact-section py-4 md:py-12 -mt-8 mb-8 lg:mb-0">
       {" "}
       <Container className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
         {/* Left side - Title and content */}
-        <div className="w-full flex flex-col justify-center text-center lg:text-left border border-heading-1 rounded-3xl p-6 md:p-8">
+        <div className="w-full flex flex-col justify-center text-center lg:text-left border border-heading-1 rounded-3xl p-6 md:p-8 bg-[#f3eee5] shadow-[0_18px_40px_rgba(91,72,48,0.10)] relative overflow-hidden">
           <p className="text-lg text-gray-600">
             Better medicines, better life.
           </p>
@@ -119,7 +119,7 @@ export const ContactInfo = () => {
             <div className="relative w-full h-[250px] md:h-[280px] md:col-span-1">
               <iframe
                 src="https://maps.google.com/maps?q=23485+Eureka+Rd,+Taylor,+MI+48184&output=embed&z=17"
-                className="w-full h-full rounded-2xl"
+                className="w-full h-full rounded-2xl border-4 border-[#fffcf7]"
                 loading="lazy"
               ></iframe>
               <a

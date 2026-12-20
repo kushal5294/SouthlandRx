@@ -8,7 +8,7 @@ import { Link } from "react-router-dom";
 import { darkBlue } from "../../utils/constants";
 export const FullServices = () => {
   return (
-    <section id="services" className="mb-13 mt-15">
+    <section id="services" className="services-section relative mb-13 mt-15 py-8">
       <Container className="space-y-10 md:space-y-12 -mt-4">
         <div className="text-center mx-auto space-y-4">
           <Title>
@@ -42,7 +42,7 @@ export const FullServices = () => {
           ))}
         </div>
         <div className="text-center mx-auto space-y-4 max-w-2xl -mb-8">
-          <div className="bg-gray-200 p-6 rounded-xl">
+          <div className="bg-gray-200 border border-black p-6 rounded-xl">
             <Paragraph>
               For further details about our services, you may call us at{" "}
               <a
