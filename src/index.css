@@ -2,7 +2,7 @@
 
 @theme {
   --color-bg: 250 247 241;
-  --color-box: 243 238 229;
+  --color-box: 247 246 242;
   --box-border: 229 220 208;
   --box-sd: 91 72 48 / 0.10;
   --heading-1: 23 90 129;
@@ -25,7 +25,7 @@
     background-color: rgb(var(--color-bg));
   }
   .bg-box-bg {
-    background-color: rgb(var(--color-box));
+    background-color: transparent;
   }
   .text-heading-1 {
     color: rgb(var(--heading-1));
@@ -119,7 +119,7 @@ body {
 
 /* Warm the existing utility surfaces without changing the brand colors. */
 .bg-white {
-  background-color: #f3eee5 !important;
+  background-color: #f7f6f2 !important;
 }
 
 .border-gray-200 {
@@ -127,7 +127,28 @@ body {
 }
 
 .bg-gray-200 {
-  background-color: #f3eee5 !important;
+  background-color: transparent !important;
+}
+
+.form-panel {
+  background: rgba(255, 252, 247, 0.84) !important;
+  border-color: rgba(23, 90, 129, 0.35) !important;
+  box-shadow: 0 14px 32px rgba(91, 72, 48, 0.10);
+  backdrop-filter: blur(8px);
+}
+
+.form-panel input,
+.form-panel select,
+.form-panel textarea {
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.form-panel input:focus,
+.form-panel select:focus,
+.form-panel textarea:focus {
+  border-color: #175a81 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 2px rgba(23, 90, 129, 0.14);
 }
 
 .brand-action:hover {

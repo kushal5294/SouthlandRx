@@ -22,7 +22,7 @@ export const ResourceLinks: FC = () => {
             href={url}
             target="_blank"
             rel="noopener noreferrer"
-            className="border border-black rounded-xl p-5 bg-[#f3eee5]"
+            className="border border-[#175a81] rounded-xl p-5 bg-transparent"
           >
             <div
               style={{ color: darkBlue }}

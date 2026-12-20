@@ -9,7 +9,7 @@ export const ContactInfo = () => {
       {" "}
       <Container className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
         {/* Left side - Title and content */}
-        <div className="w-full flex flex-col justify-center text-center lg:text-left border border-heading-1 rounded-3xl p-6 md:p-8 bg-[#f3eee5] shadow-[0_18px_40px_rgba(91,72,48,0.10)] relative overflow-hidden">
+        <div className="w-full flex flex-col justify-center text-center lg:text-left border border-heading-1 rounded-3xl p-6 md:p-8 bg-transparent shadow-[0_18px_40px_rgba(91,72,48,0.10)] relative overflow-hidden">
           <p className="text-lg text-gray-600">
             Better medicines, better life.
           </p>
