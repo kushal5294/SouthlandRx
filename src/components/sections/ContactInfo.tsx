@@ -108,10 +108,9 @@ export const ContactInfo = () => {
                   />
                 </svg>
                 <div>
-                  <p>MTu: 8:30 AM - 5:00 PM</p>
-                  <p>WTh: 8:30 AM - 4:30 PM</p>
-                  <p>Fri: 8:30 AM - 3:30 PM</p>
-                  <p>Weekend: Closed</p>
+                  <p>MF: 9:00 AM - 6:00 PM</p>
+                  <p>Sat: 9:00 AM - 2:00 PM</p>
+                  <p>Sun: Closed</p>
                 </div>
               </div>
             </div>
