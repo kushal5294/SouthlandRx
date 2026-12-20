@@ -131,7 +131,7 @@ body {
 }
 
 .form-panel {
-  background: rgba(255, 252, 247, 0.84) !important;
+  background: rgba(247, 246, 242, 0.68) !important;
   border-color: rgba(23, 90, 129, 0.35) !important;
   box-shadow: 0 14px 32px rgba(91, 72, 48, 0.10);
   backdrop-filter: blur(8px);
